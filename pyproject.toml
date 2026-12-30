@@ -1,6 +1,6 @@
 [project]
 name = "croupier"
-version = "0.1.0"
+version = "0.1.1"
 description = "A blackjack game and stats simulator"
 authors = [
     {name = "Ángel Ramírez"}
