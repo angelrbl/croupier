@@ -2,11 +2,12 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-from croupier.strats import BasicStrategy, Strategy
+from croupier.strats import BasicStrategy, HitterStrategy, Strategy
 from croupier.simulation import run_simulation
 
 STRATEGY_OPTIONS = {
-    "Basic (stop at 17)": BasicStrategy
+    "Basic (stop at 17)": BasicStrategy,
+    "Hitter (never stop hitting)": HitterStrategy
 }
 
 st.set_page_config(page_title="Croupier", page_icon=":material/playing_cards:", layout="wide", initial_sidebar_state="expanded", menu_items=None)
